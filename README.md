@@ -4,6 +4,13 @@ A real-time video synchronization system where a central **Controller** manages 
 
 ---
 
+## 🔗 Live Demo
+
+**Live Link(Controller & Display):**  
+https://brand-context-zeta.vercel.app/
+
+---
+
 ## Features
 
 ### Controller
