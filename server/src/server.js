@@ -3,8 +3,7 @@ const express = require("express");
 const http = require("http");
 const { Server } = require("socket.io");
 const cors = require("cors");
-
-// const registerSocketHandlers = require("./socketHandlers");
+const registerSocketHandlers = require("./socket/registerEvents");
 
 const app = express();
 app.use(cors({
@@ -23,7 +22,7 @@ const io = new Server(server, {
     }
 });
 
-// registerSocketHandlers(io);
+registerSocketHandlers(io);
 
 const PORT = process.env.PORT || 5000;
 
