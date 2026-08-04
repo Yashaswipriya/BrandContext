@@ -1,5 +1,5 @@
 import { io } from "socket.io-client";
 
 export function createSocket() {
-    return io("http://localhost:5000");
+    return io("https://brandcontext.onrender.com");
 }
