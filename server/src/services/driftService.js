@@ -13,18 +13,9 @@ const shouldCorrect = (display) => {
     return true;
 };
 
-const updateDisplayStatus = (
-    session,
-    clientId,
-    reportedPosition,
-    state
-    ) => {
+const updateDisplayStatus = (session, clientId, reportedPosition, state) => {
     const expectedPosition = getExpectedPosition(session);
-
-    const drift = calculateDrift(
-        reportedPosition,
-        expectedPosition
-    );
+    const drift = calculateDrift(reportedPosition, expectedPosition);
 
     session.displays[clientId] = {
         ...session.displays[clientId],
@@ -38,8 +29,4 @@ const updateDisplayStatus = (
     return shouldCorrect(session.displays[clientId]);
 };
 
-module.exports = {
-    calculateDrift,
-    shouldCorrect,
-    updateDisplayStatus,
-};
+module.exports = { calculateDrift, shouldCorrect, updateDisplayStatus };
